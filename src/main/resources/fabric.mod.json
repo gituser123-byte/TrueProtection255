@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "trueprotection255",
+  "version": "${version}",
+  "name": "True Protection 255",
+  "description": "Protection values of 255 or higher fully block damage that vanilla enchantment protection applies to.",
+  "authors": [
+    "TrueProtection255"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.trueprotection.TrueProtection255"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
